@@ -4,10 +4,7 @@
 import os
 from pathlib import Path
 
-ROAST = (
-    "AI agents are middle managers with GPUs: they split one task into "
-    "nine subtasks, hold a standup, and escalate the actual work."
-)
+ROAST = 'AI agents: nine subtasks, three standups, zero work — middle management, now with GPUs.'
 
 
 def main() -> None:
